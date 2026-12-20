@@ -1,30 +1,27 @@
 # Grigory Vaganov
 
-**Backend developer · C# / .NET · Python · PostgreSQL**
+**Backend & Software Engineer**
 
-I build REST APIs and tools for moving, storing and searching data. I’m particularly interested in how software handles partial failures and how to test business rules independently of the web layer.
+I build APIs and developer tools with C# / .NET and PostgreSQL. My projects explore distributed systems, data modeling, and algorithms, with an emphasis on clear business rules, partial failure, and reproducible tests.
 
-Open to remote, part-time projects involving API development, integrations and data automation. I prefer to work asynchronously in English or Russian.
+## Selected projects
 
-## Public projects
+### [FightClub](https://github.com/rome-crypto/FightClub) — boxing management and simulation
 
-### [FightClub](https://github.com/rome-crypto/FightClub) · Boxing simulation API
+An ASP.NET Core and PostgreSQL application for managing boxers, scheduling bouts, and simulating round-by-round results. Fight-ending rules and Elo updates live in the domain layer and can be tested independently of HTTP. The public demo runs simulations without changing shared records.
 
-I train in boxing, so I picked a domain I know to explore a backend design question. Where should the rules for ending a bout live, and how should a result affect each fighter’s rating?
+[Live demo](https://fightclub-portfolio-cv7m.onrender.com/) · [Walk through the code](https://github.com/rome-crypto/FightClub#follow-a-fight-through-the-code) · [Build and test](https://github.com/rome-crypto/FightClub#build-and-test)
 
-Follow a fight from the [ASP.NET Core controller](https://github.com/rome-crypto/FightClub/blob/master/src/FightClub.Api/Controllers/FightController.cs) through the [round simulation](https://github.com/rome-crypto/FightClub/blob/master/src/FightClub.Application/Services/FightSimulationService.cs) to the [tests for fight endings and Elo ratings](https://github.com/rome-crypto/FightClub/tree/master/tests/FightClub.Domain.Tests/Policies).
+### [Forma](https://github.com/rome-crypto/Forma) — parametric furniture studio
 
-### [VOID](https://github.com/rome-crypto/void-auth) · Frontend comparison
+A Three.js configurator that generates shelving from a module grid. The browser and Node.js API use the same model to validate projects and calculate estimates. SQLite stores immutable snapshots; the model and snapshot API have separate tests.
 
-The same sign-in interaction implemented in vanilla JavaScript, TypeScript and React. The demo lets you compare validation, saved email and error handling across all three versions.
+[Live demo](https://rome-crypto.github.io/Forma/) · [Architecture and setup](https://github.com/rome-crypto/Forma#architecture)
 
-## Private projects in development
+### [Afterhours](https://github.com/rome-crypto/Afterhours) — evening route planner
 
-| Project | Engineering focus | Current stage |
-| --- | --- | --- |
-| AION · Go | Import and search conversation archives on infrastructure the user controls | Local archive pre-alpha with synthetic data |
-| EventFlow · .NET | Track delivery attempts per webhook destination so one timeout does not trigger a retry for every recipient | Solution structure and domain design |
+A Leaflet itinerary planner for Lower Manhattan. It builds a local street graph from NYC Open Data and uses A* for walking estimates, then checks stop orders against opening hours. Tests cover route connectivity, closing conflicts, overnight scheduling, and the Node.js/SQLite snapshot API. Venues and hours are fictional.
 
-## Работа со мной
+[Live demo](https://rome-crypto.github.io/Afterhours/) · [Routing and scheduling](https://github.com/rome-crypto/Afterhours#how-it-works)
 
-Разрабатываю API, интеграции между сервисами и инструменты обработки данных. Открыт к удалённым проектам с частичной занятостью. Работаю на русском и английском, предпочитаю переписку. Для первой оценки задачи достаточно примера входных данных, ожидаемого результата и срока.
+Open to remote, part-time work on API development, service integrations, and data automation.
