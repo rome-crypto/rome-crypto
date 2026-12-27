@@ -1,27 +1,39 @@
 # Grigory Vaganov
 
-**Backend & Software Engineer**
+**Software engineering · Applied mathematics · Systems design**
 
-I build APIs and developer tools with C# / .NET and PostgreSQL. My projects explore distributed systems, data modeling, and algorithms, with an emphasis on clear business rules, partial failure, and reproducible tests.
+I build backend services, developer tools and interactive applications. I'm interested in how software models real-world processes, handles failures and turns complex requirements into maintainable systems.
 
 ## Selected projects
 
-### [FightClub](https://github.com/rome-crypto/FightClub) — boxing management and simulation
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [FightClub](https://github.com/rome-crypto/FightClub) | Boxing management, fight simulation and domain modeling | C#, ASP.NET Core, PostgreSQL |
+| [Relay](https://github.com/rome-crypto/relay) | Self-hosted development workspace with Git inspection and persistent Linux terminals | Java, TypeScript, Linux, tmux |
+| [Forma](https://github.com/rome-crypto/Forma) | Parametric 3D furniture design, pricing and specification export | JavaScript, Three.js, Node.js, SQLite |
+| [Afterhours](https://github.com/rome-crypto/Afterhours) | Map-based itinerary planning, A* routing and scheduling | JavaScript, Leaflet, Node.js, SQLite |
 
-An ASP.NET Core and PostgreSQL application for managing boxers, scheduling bouts, and simulating round-by-round results. Fight-ending rules and Elo updates live in the domain layer and can be tested independently of HTTP. The public demo runs simulations without changing shared records.
+**Live demos:** [FightClub](https://fightclub-portfolio-cv7m.onrender.com/) · [Forma](https://rome-crypto.github.io/Forma/) · [Afterhours](https://rome-crypto.github.io/Afterhours/)
 
-[Live demo](https://fightclub-portfolio-cv7m.onrender.com/) · [Walk through the code](https://github.com/rome-crypto/FightClub#follow-a-fight-through-the-code) · [Build and test](https://github.com/rome-crypto/FightClub#build-and-test)
+## Research & development
 
-### [Forma](https://github.com/rome-crypto/Forma) — parametric furniture studio
+- **[AION](https://github.com/rome-crypto/Aion)** — early-stage, self-hosted memory and context infrastructure for AI assistants, designed around portability and provider independence.
+- **[EventFlow](https://github.com/rome-crypto/EventFlow)** — an early-stage webhook delivery system exploring independent retries, delivery state and partial failures.
 
-A Three.js configurator that generates shelving from a module grid. The browser and Node.js API use the same model to validate projects and calculate estimates. SQLite stores immutable snapshots; the model and snapshot API have separate tests.
+## Technical interests
 
-[Live demo](https://rome-crypto.github.io/Forma/) · [Architecture and setup](https://github.com/rome-crypto/Forma#architecture)
+| Area | Focus |
+| --- | --- |
+| Backend | APIs, asynchronous processing, domain modeling |
+| Data | PostgreSQL, relational design, transactions |
+| Systems | Distributed systems, reliability, Linux, automation |
+| Mathematics | Probability, algorithms, optimization, dynamical systems |
+| Engineering | Architecture, automated testing, reproducible builds |
 
-### [Afterhours](https://github.com/rome-crypto/Afterhours) — evening route planner
+**Languages and tools:** C# / .NET, Python, Go, Java, TypeScript, JavaScript, SQL, Git, Docker and Linux.
 
-A Leaflet itinerary planner for Lower Manhattan. It builds a local street graph from NYC Open Data and uses A* for walking estimates, then checks stop orders against opening hours. Tests cover route connectivity, closing conflicts, overnight scheduling, and the Node.js/SQLite snapshot API. Venues and hours are fictional.
+## About
 
-[Live demo](https://rome-crypto.github.io/Afterhours/) · [Routing and scheduling](https://github.com/rome-crypto/Afterhours#how-it-works)
+I study Information Systems Development for Business at HSE University in Perm. Beyond software engineering, my interests include applied mathematics, economics and boxing.
 
-Open to remote, part-time work on API development, service integrations, and data automation.
+Open to remote, part-time opportunities in software engineering, backend development, integrations and automation.
